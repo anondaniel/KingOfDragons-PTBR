@@ -1,0 +1,101 @@
+﻿THE KING OF DRAGONS (ARCADE, CAPCOM, 1991) - TRADUÇÃO PARA PORTUGUÊS DO BRASIL
+Versão beta 1
+
+Tradução e hacking: anondaniel
+
+
+ESTADO
+------
+beta 1. Testado no FinalBurn Neo no PC, com progressão assistida por trechos, e as primeiras fases jogadas no Switch. Ainda não houve uma partida contínua normal até o fim.
+
+
+O QUE FOI TRADUZIDO
+-------------------
+- Falas, classes, nomes de fases e magias.
+- Seleção de personagem, ficha, níveis, entrada de nome e recordes.
+- Mensagens de vitória, epílogo e menus de teste.
+- Letreiros FASE, MAPA e TEMPO EXTRA.
+- Acentos adicionados à fonte.
+
+
+LIMITAÇÕES E PENDÊNCIAS
+-----------------------
+- O letreiro GO continua em inglês.
+- Na tela de título, PUSH 1P START e PLEASE INSERT COIN continuam em inglês.
+- MAPA e TEMPO EXTRA só foram conferidos montados a partir dos gráficos, ainda não em partida.
+- No MAME atual o conjunto pode acusar diferença em arquivos auxiliares (PLD); o teste principal foi no FinalBurn Neo.
+
+
+QUAL ARQUIVO USAR
+-----------------
+Conjunto "kod" (World 910805; não serve para a 910711, para a versão USA nem para hacks).
+Os patches mudam os arquivos abaixo. Os demais continuam iguais.
+
+kd-2m.3c  (524288 bytes)
+  original CRC32 9EF36604  SHA-1 B42CA0A910B65E1E7BB6E7D734E853CE67E821BF
+  depois   CRC32 8BA5195A  SHA-1 0E0D3CA23A992A5CB8D40BA673BE5E521DCF5530
+
+kd-4m.5c  (524288 bytes)
+  original CRC32 402B9B4F  SHA-1 4C11976976EADF1AD293B31B0A4D047D05032B06
+  depois   CRC32 8F2ECBD6  SHA-1 BD95AE43C66D48EBD4521B16CF83D225A1787D3C
+
+kd-6m.4c  (524288 bytes)
+  original CRC32 113358F3  SHA-1 9D98EAFA74A046F65BF3847FE1D88EA1B0C82B0C
+  depois   CRC32 046527AD  SHA-1 B5BFE307989CD1A6EE219F6BBAC9CA7A8ABB20FB
+
+kd-8m.6c  (524288 bytes)
+  original CRC32 38853C44  SHA-1 A6E552FB0138A76A7878B90D202904E2B44AE7EC
+  depois   CRC32 F7806CDD  SHA-1 7CE4D9FA1321DE69D0B398B409E294C68E56A8A7
+
+kd_29.10e  (131072 bytes)
+  original CRC32 0360FA72  SHA-1 274769C8717A874397CF37369E3EF80A682D9EF2
+  depois   CRC32 045CA2DD  SHA-1 F608DD63593DEE0526107A51AA33DB2A231F067E
+
+kd_36a.10f  (131072 bytes)
+  original CRC32 95A3CEF8  SHA-1 9B75C1ED0EAFACC230197FFD9B81E0C8F4F2C464
+  depois   CRC32 F3873E7B  SHA-1 0501CFE2D0943C12F5CBE18CADFF314E2DC09103
+
+kde_30a.11e  (131072 bytes)
+  original CRC32 FCB5EFE2  SHA-1 6122E4852633876FF2CCD4B72296FCE96446B3EE
+  depois   CRC32 53D0FB29  SHA-1 E932B4BD7D4F24F7677F34DD3464AC5AE62DEEF4
+
+kde_31a.12e  (131072 bytes)
+  original CRC32 C710D722  SHA-1 A2E9B84D3E7D835A910AB9F584BDC64C2559995A
+  depois   CRC32 FCD118B8  SHA-1 74342E561850CB24A03BB76DAB20378C21A979C0
+
+kde_37a.11f  (131072 bytes)
+  original CRC32 F22E5266  SHA-1 2FBADCE701218F4A56BFD6DFD758ABACB34A2181
+  depois   CRC32 8F5656FE  SHA-1 FA8D7ECF5F4EBAD97B92CC3F4629DC6717DE44E8
+
+kde_38a.12f  (131072 bytes)
+  original CRC32 57D6ED3A  SHA-1 A47DA5068723C8E16ED458FBFA3E3DB57B32D87D
+  depois   CRC32 67484375  SHA-1 9F27DDA535D3990FB2D0ABA74C77C2E6046E85F0
+
+
+COMO APLICAR
+------------
+1. Descompacte o seu kod.zip original numa pasta.
+2. Aplique em cada arquivo da lista o patch de mesmo nome que está em patch\.
+   Use o .bps (confere o original) ou o .ips, nunca os dois no mesmo arquivo.
+   Ferramentas: Floating IPS ou ROM Patcher JS.
+3. Confira o CRC32 de cada arquivo com a tabela acima.
+
+
+COMO JOGAR
+----------
+FinalBurn Neo (RetroArch, PC ou Switch):
+- Deixe o kod.zip ORIGINAL na sua pasta de jogos.
+- Crie um kod.zip só com os arquivos que o patch mudou e coloque em
+  system/fbneo/patched/ (no Switch: /retroarch/cores/system/fbneo/patched/).
+- Deixe ligada a opção "Allow patched romsets" e abra o zip original.
+
+MAME:
+- Compacte todos os arquivos (originais e alterados, sem pasta dentro do zip)
+  como kod.zip. O MAME avisa que o checksum é diferente; é esperado.
+
+
+CRÉDITOS
+--------
+tradução e hacking: anondaniel. Jogo original: Capcom.
+
+Este pacote não contém a ROM.
