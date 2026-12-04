@@ -1,5 +1,7 @@
 # The King of Dragons (arcade, Capcom, 1991): tradução PT-BR (beta 1)
 
+> Todas as minhas traduções PT-BR: **[anondaniel.github.io](https://anondaniel.github.io)**
+
 Tradução para português brasileiro de **The King of Dragons** (fliperama CPS-1, Capcom, 1991), o beat 'em up de fantasia para até 3 jogadores.
 
 ![telas](imagens/mosaico.png)
